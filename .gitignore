@@ -1,0 +1,18 @@
+# Environments
+venv/
+env/
+.env
+.venv
+__pycache__/
+
+# Output files
+sessions_to_delete.json
+*.html
+*.txt
+!requirements.txt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
